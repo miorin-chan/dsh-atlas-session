@@ -21,7 +21,8 @@
   在普通用户消息的复制按钮左侧点回退图标，可将该轮消息放回输入框并归档原对话。
 
 - [消息翻译](../../dsh-message-translate/README.zh.md)。
-  在用户消息或助手回复的操作行点翻译图标，把该条消息发给 Google 翻译并在下方显示译文。
+  在用户消息或助手回复的操作行点翻译图标，用 DSH 已配置的 LLM 流式翻译该条消息并在下方以 Markdown 显示译文，
+  支持切换目标语言和模型。
 
 - [排队发送提示](../../dsh-composer-queue-indicator/README.zh.md)。
   会话忙碌时，若 Enter 会将草稿加入队列，按钮就显示排队图标。
@@ -42,7 +43,7 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-「君子未言」「消息翻译」「排队发送提示」和「入木三分」使用指向同工作区源码的本地 `link:`。
+当前「消息翻译」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
 生成器复制源插件的行 ID 与初始配置。
 卡片的启停由 profile 的 bundle 选择管理，卡内开关按行 ID 管理。
 
@@ -109,8 +110,8 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   and archive the original conversation.
 
 - [Message translation](../../dsh-message-translate/README.md).
-  Click the translate icon in a user or assistant message’s action row to send that message to Google Translate
-  and show the result below.
+  Click the translate icon in a user or assistant message’s action row
+  to stream a Markdown translation using the LLM configured in DSH, with target-language and model selection.
 
 - [Queue send indicator](../../dsh-composer-queue-indicator/README.md).
   While the session is busy, Send shows a queue icon when Enter would queue the draft.

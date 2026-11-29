@@ -15,8 +15,8 @@ importers:
         specifier: 0.1.0
         version: 0.1.0
       '@miorin/dsh-message-translate':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: link:../dsh-message-translate
+        version: link:../dsh-message-translate
       '@miorin/dsh-next-actions':
         specifier: 0.1.9
         version: 0.1.9
@@ -246,10 +246,6 @@ packages:
     resolution: {integrity: sha512-qB2/ytPBX6jZBdDcwxESJd6A5AKMY100R3l7sN1Z10aAs84Pt6Xa1cN3SS4lxBokD47KKSkRdfMH56BzPAUKqA==}
     engines: {dsh: '>=0.2.2-rc.5'}
 
-  '@miorin/dsh-message-translate@0.1.0':
-    resolution: {integrity: sha512-ExFI+eI8mNU/0phdH8O/4Z0EmUTo7U21tdT/+lAPV9x4XL7ED4U95cDZPhOFl95yaathN6exEfzknbtZHNBb1A==}
-    engines: {dsh: '>=0.2.2-rc.5'}
-
   '@miorin/dsh-next-actions@0.1.9':
     resolution: {integrity: sha512-mUgUtCIpy0WrWBnui/dpKCuR1eN/VklWoXyj38ZWCUroELaxLBobzv6dYynRE8ly3BQbgGOjvr9NSL167NLlEw==}
     engines: {dsh: '>=0.2.2-rc.1'}
@@ -389,8 +385,6 @@ snapshots:
   '@miorin/dsh-auto-pin-session@0.1.0': {}
 
   '@miorin/dsh-composer-queue-indicator@0.1.0': {}
-
-  '@miorin/dsh-message-translate@0.1.0': {}
 
   '@miorin/dsh-next-actions@0.1.9': {}
 

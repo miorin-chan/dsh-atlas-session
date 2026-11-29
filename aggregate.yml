@@ -1,5 +1,5 @@
 name: '@miorin/dsh-atlas-session'
-version: 0.2.0
+version: 0.2.1
 private: false
 description: 'Next actions, private closing notes, Agent preset switching in idle sessions, session sounds on macOS, session title history, conversation rewind, message translation, an indicator for queued sends, and automatic pinning of new sessions.'
 license: MIT
@@ -26,7 +26,7 @@ plugins:
     spec: 0.1.0
     enabled: true
   - name: '@miorin/dsh-message-translate'
-    spec: 0.1.0
+    spec: link:../dsh-message-translate
     enabled: true
   - name: '@miorin/dsh-composer-queue-indicator'
     spec: 0.1.0
