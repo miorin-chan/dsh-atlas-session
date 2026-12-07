@@ -34,7 +34,7 @@
     "docs/DETAIL.*.md"
   ],
   "engines": {
-    "dsh": ">=0.2.2-rc.5",
+    "dsh": ">=0.2.3-alpha.4",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -48,8 +48,8 @@
     "prepublishOnly": "dsh-aggregate verify-release . && npm run build"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.1.0",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.2-rc.5",
+    "@deepseek-ai/cordis": "4.2.0-alpha.3",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.4",
     "@miorin/dsh-aggregate": "0.1.0",
     "@types/node": "22.20.5",
     "esbuild": "0.28.2",
@@ -97,7 +97,7 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-next-actions": "0.1.9",
+    "@miorin/dsh-next-actions": "link:../dsh-next-actions",
     "@miorin/dsh-session-caesura": "0.1.1",
     "@miorin/dsh-preset-switch": "0.1.1",
     "@miorin/dsh-session-sounds": "0.1.1",

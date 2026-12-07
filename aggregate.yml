@@ -4,11 +4,11 @@ private: false
 description: 'Next actions, private closing notes, Agent preset switching in idle sessions, session sounds on macOS, session title history, conversation rewind, message translation, an indicator for queued sends, and automatic pinning of new sessions.'
 license: MIT
 engines:
-  dsh: '>=0.2.2-rc.5'
+  dsh: '>=0.2.3-alpha.4'
   node: '^22.18.0 || >=24.11.0'
 plugins:
   - name: '@miorin/dsh-next-actions'
-    spec: 0.1.9
+    spec: link:../dsh-next-actions
     enabled: true
   - name: '@miorin/dsh-session-caesura'
     spec: 0.1.1
