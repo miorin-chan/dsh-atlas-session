@@ -9,32 +9,32 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-auto-pin-session':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-composer-queue-indicator':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-message-translate':
-        specifier: link:../dsh-message-translate
-        version: link:../dsh-message-translate
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-next-actions':
-        specifier: link:../dsh-next-actions
-        version: link:../dsh-next-actions
+        specifier: 0.1.11
+        version: 0.1.11
       '@miorin/dsh-preset-switch':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-session-caesura':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-session-rewind':
-        specifier: 0.1.0
-        version: 0.1.0
+        specifier: 0.1.2
+        version: 0.1.2
       '@miorin/dsh-session-sounds':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-session-title-history':
-        specifier: 0.1.1
-        version: 0.1.1
+        specifier: 0.1.3
+        version: 0.1.3
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.0-alpha.3
@@ -238,33 +238,41 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-auto-pin-session@0.1.0':
-    resolution: {integrity: sha512-vPQ7x4t9PS2bmpsmS4qiFtr6/UHLZc/VER0IHyAOVJXX18HYAuh5sg8Z9M50pdWhnqN9Ee7Sxbla8X6ryOwuQQ==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-auto-pin-session@0.1.2':
+    resolution: {integrity: sha512-HFQt9JoYI+r8xkEocr6yGzfuHOkzwghDq8vsLeRx/NtbwHBJiKPYf/mbnbF2hfWCc8vfvKJU0+L5+JR/9ZYzmw==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-composer-queue-indicator@0.1.0':
-    resolution: {integrity: sha512-qB2/ytPBX6jZBdDcwxESJd6A5AKMY100R3l7sN1Z10aAs84Pt6Xa1cN3SS4lxBokD47KKSkRdfMH56BzPAUKqA==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-composer-queue-indicator@0.1.2':
+    resolution: {integrity: sha512-lO5zcT1cu4UUinhpkiNQjXe1/qxIteVcLRLxHdEwGvmGyN3BBaFfQpuRlcJc6wd5USkMhS1H17OOc5bCSHnAFQ==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-preset-switch@0.1.1':
-    resolution: {integrity: sha512-QsYq9mbqZb9CxZK1yrxNHwTYuuvEECtNh/b8/RsCGr3zFdXxVpYBbVZqU/tVB95AKH47y1AFXP4NZsHknq83YQ==}
-    engines: {dsh: '>=0.2.2-rc.3'}
+  '@miorin/dsh-message-translate@0.1.2':
+    resolution: {integrity: sha512-wlOX1jPX8/Ujz7Js0JbX0eihSk/6LvFs3MCz5phcs/mQmYZnJvFaTp9qvwNgcQtrp9iRMxrfAMEpgVaSmV3x6Q==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-session-caesura@0.1.1':
-    resolution: {integrity: sha512-aLmd7yYgcC+1LYk+ekE6Jss2WGmjo/ZJDqFB6EkFu155WmEklX0uPdC7XNt+FwPlLjMWj4YaRzG6Ls1WQBu0SQ==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-next-actions@0.1.11':
+    resolution: {integrity: sha512-XvVZ1Gvl0icyTTfW+2WobwyLrD5cgjFILAbHuQuGpEIcNHsyYWU9XoRqP0eUKIjipuVSxGjXTX+MZuz1gXnirg==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-session-rewind@0.1.0':
-    resolution: {integrity: sha512-FemXhulsK0A+rVLsBaYpvcpvtoYjdp4fP7yblZoZiVFLRImAVoACHWvRYapQkLt3ItkGKathMdcOn/DLuvcV9Q==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-preset-switch@0.1.3':
+    resolution: {integrity: sha512-R7qhpN87oxdgKe6HA9lf+sjysaCbeC8OajVjymb7Tgbb3SQ6AAl7v0tYro8i1jMFEj9dbMI3HZppyVIzcDEcxw==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-session-sounds@0.1.1':
-    resolution: {integrity: sha512-EVo3rHDJjwHzgDblbIEtL3TWggBCXr7nXc49LiIJ8XyGKyzMc3z+lKWJReO7dSJ+V1qnr9XRJnjR3uImlwHXcA==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-session-caesura@0.1.3':
+    resolution: {integrity: sha512-cn9kpFt1H9diZVz+svVJPzxl+DIqqRjOU1Lty1/mC9a1GBc/TFhdeCjlBJkYUFZ3mrIOnikgmsfO4roYsbSvUw==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
-  '@miorin/dsh-session-title-history@0.1.1':
-    resolution: {integrity: sha512-k6Zf71+hZSJ3OuxTrsTcmk88fEXdofCTt8zy99Gv0LD+3rbiws3qKsWGZ+MdCnPAT+skIJog3CjRCMJ6tyxMsw==}
-    engines: {dsh: '>=0.2.2-rc.5'}
+  '@miorin/dsh-session-rewind@0.1.2':
+    resolution: {integrity: sha512-0aGL0IIJcH0MeEbdMTaEXZyvpXAmxI4PX3ojeZe45i2G7sd6k/GlvaoxOpdZxlI30uwRwkIBbsbIH1rqC3h2LQ==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
+
+  '@miorin/dsh-session-sounds@0.1.3':
+    resolution: {integrity: sha512-OpA7jApxYI4oAosnCu4BGK46lfnCo/z+qAbm01urNyfQgnEDtAWxBeL8lXlpTPgufyjeuoa4M5UOAZ5Ng3GBKg==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
+
+  '@miorin/dsh-session-title-history@0.1.3':
+    resolution: {integrity: sha512-ZLThAa70GMw4qmyQrdAgTJ9rh8DBfB/tcWQTl76cucb9N8OVqbkuKvlLztUuM8Uvdn/HA/GT2XR9l+PnyFvXaQ==}
+    engines: {dsh: '>=0.2.3-alpha.4 <0.2.4-0'}
 
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
@@ -378,19 +386,23 @@ snapshots:
 
   '@miorin/dsh-aggregate@0.1.0': {}
 
-  '@miorin/dsh-auto-pin-session@0.1.0': {}
+  '@miorin/dsh-auto-pin-session@0.1.2': {}
 
-  '@miorin/dsh-composer-queue-indicator@0.1.0': {}
+  '@miorin/dsh-composer-queue-indicator@0.1.2': {}
 
-  '@miorin/dsh-preset-switch@0.1.1': {}
+  '@miorin/dsh-message-translate@0.1.2': {}
 
-  '@miorin/dsh-session-caesura@0.1.1': {}
+  '@miorin/dsh-next-actions@0.1.11': {}
 
-  '@miorin/dsh-session-rewind@0.1.0': {}
+  '@miorin/dsh-preset-switch@0.1.3': {}
 
-  '@miorin/dsh-session-sounds@0.1.1': {}
+  '@miorin/dsh-session-caesura@0.1.3': {}
 
-  '@miorin/dsh-session-title-history@0.1.1': {}
+  '@miorin/dsh-session-rewind@0.1.2': {}
+
+  '@miorin/dsh-session-sounds@0.1.3': {}
+
+  '@miorin/dsh-session-title-history@0.1.3': {}
 
   '@standard-schema/spec@1.1.0': {}
 
