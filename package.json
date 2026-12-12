@@ -33,7 +33,7 @@
     "docs/DETAIL.*.md"
   ],
   "engines": {
-    "dsh": ">=0.2.3-alpha.4 <0.2.4-0",
+    "dsh": ">=0.3.0-alpha.1 <0.3.1-0",
     "node": "^22.18.0 || >=24.11.0"
   },
   "scripts": {
@@ -47,8 +47,8 @@
     "prepublishOnly": "dsh-aggregate verify-release . && npm run build"
   },
   "devDependencies": {
-    "@deepseek-ai/cordis": "4.2.0-alpha.3",
-    "@deepseek-ai/dsh-client-ui-primitives": "0.2.3-alpha.4",
+    "@deepseek-ai/cordis": "4.2.0-alpha.4",
+    "@deepseek-ai/dsh-client-ui-primitives": "0.3.0-alpha.1",
     "@miorin/dsh-aggregate": "0.1.0",
     "@types/node": "22.20.5",
     "esbuild": "0.28.2",
@@ -96,15 +96,15 @@
     }
   },
   "dependencies": {
-    "@miorin/dsh-next-actions": "0.1.11",
-    "@miorin/dsh-session-caesura": "0.1.3",
-    "@miorin/dsh-preset-switch": "0.1.3",
-    "@miorin/dsh-session-sounds": "0.1.3",
-    "@miorin/dsh-session-title-history": "0.1.3",
-    "@miorin/dsh-session-rewind": "0.1.2",
-    "@miorin/dsh-message-translate": "0.1.2",
-    "@miorin/dsh-composer-queue-indicator": "0.1.2",
-    "@miorin/dsh-auto-pin-session": "0.1.2"
+    "@miorin/dsh-next-actions": "link:../dsh-next-actions",
+    "@miorin/dsh-session-caesura": "link:../dsh-session-caesura",
+    "@miorin/dsh-preset-switch": "link:../dsh-preset-switch",
+    "@miorin/dsh-session-sounds": "link:../dsh-session-sounds",
+    "@miorin/dsh-session-title-history": "link:../dsh-session-title-history",
+    "@miorin/dsh-session-rewind": "link:../dsh-session-rewind",
+    "@miorin/dsh-message-translate": "link:../dsh-message-translate",
+    "@miorin/dsh-composer-queue-indicator": "link:../dsh-composer-queue-indicator",
+    "@miorin/dsh-auto-pin-session": "link:../dsh-auto-pin-session"
   },
   "publishConfig": {
     "access": "public"
