@@ -9,32 +9,32 @@ importers:
   .:
     dependencies:
       '@miorin/dsh-auto-pin-session':
-        specifier: link:../dsh-auto-pin-session
-        version: link:../dsh-auto-pin-session
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-composer-queue-indicator':
-        specifier: link:../dsh-composer-queue-indicator
-        version: link:../dsh-composer-queue-indicator
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-message-translate':
-        specifier: link:../dsh-message-translate
-        version: link:../dsh-message-translate
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-next-actions':
-        specifier: link:../dsh-next-actions
-        version: link:../dsh-next-actions
+        specifier: 0.1.12
+        version: 0.1.12
       '@miorin/dsh-preset-switch':
-        specifier: link:../dsh-preset-switch
-        version: link:../dsh-preset-switch
+        specifier: 0.1.4
+        version: 0.1.4
       '@miorin/dsh-session-caesura':
-        specifier: link:../dsh-session-caesura
-        version: link:../dsh-session-caesura
+        specifier: 0.1.4
+        version: 0.1.4
       '@miorin/dsh-session-rewind':
-        specifier: link:../dsh-session-rewind
-        version: link:../dsh-session-rewind
+        specifier: 0.1.3
+        version: 0.1.3
       '@miorin/dsh-session-sounds':
-        specifier: link:../dsh-session-sounds
-        version: link:../dsh-session-sounds
+        specifier: 0.1.4
+        version: 0.1.4
       '@miorin/dsh-session-title-history':
-        specifier: link:../dsh-session-title-history
-        version: link:../dsh-session-title-history
+        specifier: 0.1.4
+        version: 0.1.4
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.0-alpha.4
@@ -43,8 +43,8 @@ importers:
         specifier: 0.3.0-alpha.1
         version: 0.3.0-alpha.1(@deepseek-ai/cordis@4.2.0-alpha.4)
       '@miorin/dsh-aggregate':
-        specifier: link:../../packages/dsh-aggregate
-        version: link:../../packages/dsh-aggregate
+        specifier: 0.1.1
+        version: 0.1.1
       '@types/node':
         specifier: 22.20.5
         version: 22.20.5
@@ -233,6 +233,47 @@ packages:
     cpu: [x64]
     os: [win32]
 
+  '@miorin/dsh-aggregate@0.1.1':
+    resolution: {integrity: sha512-fZaCSZ6wBmOHYARRKSkXus34oIU6XixjEThMw42n4KqDCn2EnY2tkN7yjBbR1K5nDzM7z7lX9htchZjTOLcNAw==}
+    engines: {node: ^22.18.0 || >=24.11.0}
+    hasBin: true
+
+  '@miorin/dsh-auto-pin-session@0.1.3':
+    resolution: {integrity: sha512-jo4uYlkQM3sTdL9svwXLCCFeQU6Rp2WEDvZekoSPyjIFXJh8t9Z6ziD2lLLqAdZHHh5yblPMBG1YY1YdOSi4nQ==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-composer-queue-indicator@0.1.3':
+    resolution: {integrity: sha512-+XKpQRZyVKi360o5jklw1zDGK/xExSR87Ujvn9nbJs27dXaCRYIwSjeiPGYEPi6I7m/q4WTI+Km7j6M7aoZz3Q==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-message-translate@0.1.3':
+    resolution: {integrity: sha512-FwgJ7gdNGBkmJ4eSvEDEssmR2F2yUiAa83nkVLMf4vmFYp5+m5B5iVY6Rz3SnZemYp0wL3QmpnNNcP2XedTCig==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-next-actions@0.1.12':
+    resolution: {integrity: sha512-EmfH4E5F7LKbYvubFXQgbl9FTk/395MrHwZA7e/vs65dtqWhm96StSDS9ZcYyRy+0EqUe/5nUcDqQauyn88s1w==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-preset-switch@0.1.4':
+    resolution: {integrity: sha512-kmViBr0UTNxtsQlcebou4ERqLU67ww9PV8jboHeL4XoF/xLAOn0+8wkbN5mUX2W2S7pr+euQVAfzuVofuEr73A==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-session-caesura@0.1.4':
+    resolution: {integrity: sha512-zoVRIFjrLupmEiyfAFyqVhwbUyCnrTgUtsCUmX7c28zyiAQnSeJIMEi2jzKgN1c8ii8HPBD1KTW6iycreoAoeQ==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-session-rewind@0.1.3':
+    resolution: {integrity: sha512-ohjWnBgIlDiyyRpEixzSWkyjY1YX3kb4T+fU88SkLGR8Xv7KMp+N1/opQClQvcYYJ73OSAq45wxGi9ZoRaugKw==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-session-sounds@0.1.4':
+    resolution: {integrity: sha512-dA0mri7WPNnk/YU+c8rDGou/TSg409k+L1U+WgL3XCJqPh1Vk8NVxEtoxsvKRgGBhSvm5nVQL0/R3JfPKxlAgg==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
+  '@miorin/dsh-session-title-history@0.1.4':
+    resolution: {integrity: sha512-YMhXioFsae3sohMdSH9nLIXTmHLNwStkq7WjgyPCMlSeB5QCMcldKWvlfIGxDLE7Dj6aM4WS/mUw9eWlk1bkLQ==}
+    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
+
   '@standard-schema/spec@1.1.0':
     resolution: {integrity: sha512-l2aFy5jALhniG5HgqrD6jXLi/rUWrKvqN/qJx6yoJsgKhblVd+iqqU4RCXavm/jPityDo5TCvKMnpjKnOriy0w==}
 
@@ -342,6 +383,26 @@ snapshots:
 
   '@esbuild/win32-x64@0.28.2':
     optional: true
+
+  '@miorin/dsh-aggregate@0.1.1': {}
+
+  '@miorin/dsh-auto-pin-session@0.1.3': {}
+
+  '@miorin/dsh-composer-queue-indicator@0.1.3': {}
+
+  '@miorin/dsh-message-translate@0.1.3': {}
+
+  '@miorin/dsh-next-actions@0.1.12': {}
+
+  '@miorin/dsh-preset-switch@0.1.4': {}
+
+  '@miorin/dsh-session-caesura@0.1.4': {}
+
+  '@miorin/dsh-session-rewind@0.1.3': {}
+
+  '@miorin/dsh-session-sounds@0.1.4': {}
+
+  '@miorin/dsh-session-title-history@0.1.4': {}
 
   '@standard-schema/spec@1.1.0': {}
 
