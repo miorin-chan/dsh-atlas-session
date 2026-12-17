@@ -1,6 +1,6 @@
 {
   "name": "@miorin/dsh-atlas-session",
-  "version": "0.2.3",
+  "version": "0.2.4",
   "license": "MIT",
   "type": "module",
   "description": "Next actions, private closing notes, Agent preset switching in idle sessions, session sounds on macOS, session title history, conversation rewind, message translation, an indicator for queued sends, and automatic pinning of new sessions.",
@@ -100,7 +100,7 @@
     "@miorin/dsh-composer-queue-indicator": "0.1.3",
     "@miorin/dsh-message-translate": "0.1.3",
     "@miorin/dsh-next-actions": "0.1.12",
-    "@miorin/dsh-preset-switch": "0.1.4",
+    "@miorin/dsh-preset-switch": "0.1.5",
     "@miorin/dsh-session-caesura": "0.1.4",
     "@miorin/dsh-session-rewind": "0.1.3",
     "@miorin/dsh-session-sounds": "0.1.4",

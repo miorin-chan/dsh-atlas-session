@@ -21,8 +21,8 @@ importers:
         specifier: 0.1.12
         version: 0.1.12
       '@miorin/dsh-preset-switch':
-        specifier: 0.1.4
-        version: 0.1.4
+        specifier: 0.1.5
+        version: 0.1.5
       '@miorin/dsh-session-caesura':
         specifier: 0.1.4
         version: 0.1.4
@@ -254,8 +254,8 @@ packages:
     resolution: {integrity: sha512-EmfH4E5F7LKbYvubFXQgbl9FTk/395MrHwZA7e/vs65dtqWhm96StSDS9ZcYyRy+0EqUe/5nUcDqQauyn88s1w==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
-  '@miorin/dsh-preset-switch@0.1.4':
-    resolution: {integrity: sha512-kmViBr0UTNxtsQlcebou4ERqLU67ww9PV8jboHeL4XoF/xLAOn0+8wkbN5mUX2W2S7pr+euQVAfzuVofuEr73A==}
+  '@miorin/dsh-preset-switch@0.1.5':
+    resolution: {integrity: sha512-0O2S8MGbPgpTA1m2P/MYflftTWi292/96Z4rq/E51ELfRD9yV3mN4a9zzy4Brg0lqYVKsEGol4w7IwdgoKnHWA==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
 
   '@miorin/dsh-session-caesura@0.1.4':
@@ -394,7 +394,7 @@ snapshots:
 
   '@miorin/dsh-next-actions@0.1.12': {}
 
-  '@miorin/dsh-preset-switch@0.1.4': {}
+  '@miorin/dsh-preset-switch@0.1.5': {}
 
   '@miorin/dsh-session-caesura@0.1.4': {}
 
