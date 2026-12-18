@@ -11,6 +11,10 @@
   一轮结束后，点发送按钮旁的 `𝄽`，把草稿存为当前浏览器里的私人笔记。
 - [Agent 模式切换](../../dsh-preset-switch/README.zh.md)。
   会话空闲时，从标题栏的 preset 名旁打开选择器。
+- [模型预设](../../dsh-model-presets/README.zh.md)。
+  从输入框的模型菜单中保存或选用模型和推理等级。
+  展开「插件 → 会话模块化改良计划 → 模型预设」，可以从最近 50 个主对话用过的组合中添加预设。
+  添加后保留当前会话的选择。
 - [会话声音提醒](../../dsh-session-sounds/README.zh.md)。
   在 macOS 桌面端，回复完成或会话等你响应时播放提示音。
 - [会话标题历史](../../dsh-session-title-history/README.zh.md)。
@@ -34,7 +38,7 @@
 
 ## 兼容条件
 
-需要 DeepSeek Harness `0.2.2-rc.5` 的 Web 客户端。
+需要 DeepSeek Harness `>=0.3.0-rc.4 <0.3.1-0` 的 Web 界面或桌面端。
 
 ## 安装
 
@@ -43,16 +47,15 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-当前「消息翻译」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
-生成器复制源插件的行 ID 与初始配置。
+当前「模型预设」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
+本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
 卡片的启停由 profile 的 bundle 选择管理，卡内开关按行 ID 管理。
 
 ## 维护
 
-在 Node.js 22.18 或更新版本运行 `pnpm install`，
-安装固定版本并从 `scripts/aggregate/` 的 TypeScript 源码构建 `scripts/dsh-aggregate.mjs`，再更新入库的 patch。
-`npm test` 重新生成并校验，`npm run check` 只读检查生成器和聚合字段是否有漂移。
-手动生成用 `npm run build`，原有的 `pnpm run aggregate` 仍可用。
+在 `package.json` 声明的 Node.js 版本上运行 `pnpm install`。
+`npm run build` 调用 `@miorin/dsh-aggregate` 生成成员列表、聚合入口与 patch，再构建运行文件。
+`npm test` 重新生成并校验，`npm run check` 校验清单、测试、类型、产物和宿主版本。
 新增或升级成员时，先更新[聚合清单](../aggregate.yml)。
 对注册表成员，用 `pnpm add --save-exact --ignore-scripts <包名>@<版本>` 装齐新版本。
 对 `link:` 成员，先构建该成员的本地源码。
@@ -63,14 +66,19 @@
 发布从独立干净检出执行 `pnpm install --frozen-lockfile`，检查生成的改动并运行 `npm test`。
 发布检查要求成员来自该检出的注册表依赖树。
 发布前需将所有本地 `link:` 成员改为可从 npm 安装的固定版本。
-发布包中的 `scripts/dsh-aggregate.mjs` 包含 YAML 解析器。
-装好成员依赖后，可用 `node scripts/dsh-aggregate.mjs check .` 校验。
+可用 `pnpm exec dsh-aggregate verify-release .` 检查发布条件。
 
 在一次性 Web profile 中核对整卡、逐行启停和各功能的独立使用。
 迁移现有 profile 时，先记下各成员的开关状态，移除独立 bundle，再安装聚合卡并核对各行。
 如果要改回独立安装，先移除聚合卡。
 
 ## 验证记录
+
+2026-12-18 在 DSH `0.3.0-rc.4` 的一次性 Web 环境验证了十个本地成员的快照。
+展开「模型预设」可见四个离线对话提供的三种组合。
+逐项添加后，关掉该成员，模型菜单恢复原生布局，其他开关保持不变。
+重新启用后仍有三项，方向键与回车能跨提供方切换，拖动排序后重新打开菜单可见新顺序。
+本轮没有逐一触发其他九项功能。独立插件的验证范围见[模型预设验证记录](../../dsh-model-presets/docs/VERIFICATION.md)。
 
 2026-11-21 在 DSH `0.2.2-rc.5` 上与 Mobile Atlas 同装至一次性 Web profile，隔离服务器成功监听回环端口。
 合成配置中的三个成员行各出现一次，行 ID 和初始配置与源插件一致。
@@ -98,6 +106,9 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   After a turn, click `𝄽` beside Send to save the draft as a private note in this browser.
 - [Agent mode switch](../../dsh-preset-switch/README.md).
   When the session is idle, open the menu beside the preset name in the header.
+- [Model presets](../../dsh-model-presets/README.md).
+  Save and select models with reasoning efforts in the composer’s model menu.
+  Expand **Model presets** in this bundle’s settings to add combinations from up to 50 recent chats.
 - [Session sounds](../../dsh-session-sounds/README.md).
   On macOS Desktop, hear a cue when a reply finishes or the session needs your response.
 - [Session title history](../../dsh-session-title-history/README.md).
@@ -124,7 +135,7 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
 
 ## Compatibility
 
-Requires the Web client on DeepSeek Harness `0.2.2-rc.5`.
+Requires the DeepSeek Harness Web interface or Desktop on `>=0.3.0-rc.4 <0.3.1-0`.
 
 ## Install
 

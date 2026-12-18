@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Sitzungen",
-    "description": "Vorschläge für nächste Schritte, private Abschlussnotizen, Wechsel der Agent-Voreinstellung in inaktiven Sitzungen, Sitzungstöne unter macOS, Verlauf der Sitzungstitel, Zurückspulen von Unterhaltungen, Nachrichtenübersetzung eine Anzeige für das Senden per Warteschlange und automatisches Anheften neuer Sitzungen.",
+    "description": "Wählen Sie aus 10 Funktionen, darunter Agent-Voreinstellungen, Modellvorgaben, Nachrichtenübersetzung und automatisches Anheften neuer Sitzungen.",
     "detail": "docs/DETAIL.de.md"
   }
 }

@@ -1,9 +1,13 @@
-Receba sugestões de próximos passos, salve notas de encerramento, alterne entre predefinições do agente,
-ouça alertas e consulte o histórico de títulos das sessões.
-Clique no ícone de retroceder ao lado de Copiar em uma mensagem do usuário para devolvê-la ao campo de entrada.
-Clique no ícone de tradução abaixo de uma mensagem para traduzi-la em streaming com o LLM configurado.
-Enquanto a sessão está ocupada, o ícone Enviar indica se o clique colocará a mensagem na fila.
-Novas sessões podem ser fixadas automaticamente na barra lateral.
-Você pode ativar ou desativar cada função separadamente.
+Você pode ativar ou desativar cada um dos 10 recursos separadamente.
+Quando a sessão estiver ociosa, troque a predefinição do agente no cabeçalho.
+No menu de modelos do campo de mensagem,
+escolha uma predefinição de modelo para mudar o modelo e o esforço de raciocínio de uma só vez.
+
+Receba sugestões de próximos passos, salve notas finais privadas,
+consulte o histórico de títulos e ouça alertas no macOS.
+Use os ícones abaixo das mensagens para traduzi-las com o LLM configurado ou devolver uma
+mensagem sua ao campo de entrada.
+O ícone de envio indica se a mensagem vai entrar na fila.
+Novas sessões podem ser fixadas automaticamente ao enviar a primeira mensagem.
 
 [Documentação completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

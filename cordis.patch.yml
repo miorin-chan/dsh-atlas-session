@@ -13,6 +13,9 @@
     # @miorin/dsh-preset-switch
     - id: dsh-preset-switch
       name: '@miorin/dsh-preset-switch'
+    # @miorin/dsh-model-presets
+    - id: dsh-model-presets
+      name: '@miorin/dsh-model-presets'
     # @miorin/dsh-session-sounds
     - id: dsh-session-sounds
       name: '@miorin/dsh-session-sounds'

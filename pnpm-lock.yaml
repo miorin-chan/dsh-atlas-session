@@ -17,6 +17,9 @@ importers:
       '@miorin/dsh-message-translate':
         specifier: 0.1.3
         version: 0.1.3
+      '@miorin/dsh-model-presets':
+        specifier: link:../dsh-model-presets
+        version: link:../dsh-model-presets
       '@miorin/dsh-next-actions':
         specifier: 0.1.12
         version: 0.1.12

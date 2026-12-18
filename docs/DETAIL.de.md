@@ -1,10 +1,11 @@
-Holen Sie sich Vorschläge für nächste Schritte, speichern Sie Abschlussnotizen, wechseln Sie Agent-Voreinstellungen,
-hören Sie Sitzungssignale und sehen Sie den Verlauf der Sitzungstitel ein.
-Klicken Sie bei einer Nutzernachricht links neben Kopieren auf das Zurückspulen-Symbol,
-um sie wieder ins Eingabefeld zu legen.
-Klicken Sie unter einer Nachricht auf das Übersetzen-Symbol, um sie mit Ihrem konfigurierten LLM zu übersetzen.
-Bei laufender Sitzung zeigt das Sendesymbol an, ob ein Klick die Nachricht in die Warteschlange stellt.
-Neue Sitzungen können automatisch in der Seitenleiste angeheftet werden.
-Jede Funktion lässt sich separat ein- und ausschalten.
+Alle 10 Funktionen lassen sich einzeln ein- und ausschalten.
+Bei inaktiver Sitzung wechseln Sie die Agent-Voreinstellung in der Kopfzeile.
+Mit einer Modellvorgabe im Modellmenü des Eingabefelds ändern Sie Modell und Denkaufwand zusammen.
+
+Sie erhalten Vorschläge für nächste Schritte, private Abschlussnotizen, Hinweistöne unter macOS und einen Titelverlauf.
+Über die Symbole unter einer Nachricht können Sie diese mit Ihrem LLM übersetzen oder
+eine eigene Nachricht ins Eingabefeld zurückholen.
+Das Sendesymbol zeigt an, ob die Nachricht in die Warteschlange kommt.
+Neue Sitzungen lassen sich beim Senden der ersten Nachricht automatisch anheften.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

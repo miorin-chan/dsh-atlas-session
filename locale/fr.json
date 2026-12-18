@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire des sessions",
-    "description": "Suggestions pour la suite, notes de clôture privées, changement de mode de l’agent pendant les pauses, alertes sonores sur macOS, historique des titres de session, rembobinage de conversation, traduction des messages indicateur de mise en file d’attente et épinglage automatique des nouvelles sessions.",
+    "description": "Choisissez parmi 10 fonctions, dont les préréglages d’agent, les préréglages de modèle, la traduction des messages et l’épinglage automatique des nouvelles sessions.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

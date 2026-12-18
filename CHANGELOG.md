@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Include model and reasoning presets as an independent member linked to the local checkout.
+- Require DSH 0.3.0-rc.4 for the native model menu extension.
+
 ## 0.2.4 — 2026-12-17
 
 - Pin `@miorin/dsh-preset-switch` to `0.1.5` (shadows `agent-preset`
