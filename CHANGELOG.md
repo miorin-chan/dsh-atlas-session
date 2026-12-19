@@ -1,10 +1,11 @@
 # Changelog
 
-## Unreleased
+## 0.2.5 — 2026-12-19
 
-- Link `@miorin/dsh-agent-preset-switch` locally and keep the existing `dsh-preset-switch` toggle ID.
-- Include model and reasoning presets as an independent member linked to the local checkout.
-- Require DSH 0.3.0-rc.4 for the native model menu extension.
+- Switch to `@miorin/dsh-agent-preset-switch@0.1.6` (keeping the existing `dsh-preset-switch` toggle ID)
+  and include `@miorin/dsh-model-presets@0.1.0`, requiring DSH `>=0.3.0-rc.4 <0.3.1-0`.
+- Pin `@miorin/dsh-session-sounds@0.1.5`, `@miorin/dsh-session-caesura@0.1.5`,
+  and `@miorin/dsh-composer-queue-indicator@0.1.4`.
 
 ## 0.2.4 — 2026-12-17
 
