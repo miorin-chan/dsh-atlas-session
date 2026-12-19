@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano de melhoria modular para sessões",
-    "description": "Escolha entre 10 recursos, como predefinições do agente, predefinições de modelo, tradução de mensagens e fixação automática de novas sessões.",
+    "description": "Escolha entre 11 recursos, como predefinições de agente e modelo, referências a conversas anteriores, tradução de mensagens e fixação automática de novas sessões.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

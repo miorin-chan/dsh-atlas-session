@@ -25,6 +25,9 @@
     # @miorin/dsh-session-rewind
     - id: dsh-session-rewind
       name: '@miorin/dsh-session-rewind'
+    # @miorin/dsh-session-mention
+    - id: dsh-session-mention
+      name: '@miorin/dsh-session-mention'
     # @miorin/dsh-message-translate
     - id: dsh-message-translate
       name: '@miorin/dsh-message-translate'

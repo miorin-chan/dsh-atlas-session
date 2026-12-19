@@ -3,7 +3,7 @@
   "version": "0.2.5",
   "license": "MIT",
   "type": "module",
-  "description": "Choose from 10 session features, including Agent preset switching, model presets, message translation and automatic pinning of new sessions.",
+  "description": "Choose from 11 session features, including Agent and model presets, references to earlier chats, message translation and automatic pinning.",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -69,6 +69,7 @@
         "@miorin/dsh-session-sounds",
         "@miorin/dsh-session-title-history",
         "@miorin/dsh-session-rewind",
+        "@miorin/dsh-session-mention",
         "@miorin/dsh-message-translate",
         "@miorin/dsh-composer-queue-indicator",
         "@miorin/dsh-auto-pin-session"
@@ -81,6 +82,7 @@
         "@miorin/dsh-session-sounds": true,
         "@miorin/dsh-session-title-history": true,
         "@miorin/dsh-session-rewind": true,
+        "@miorin/dsh-session-mention": true,
         "@miorin/dsh-message-translate": true,
         "@miorin/dsh-composer-queue-indicator": true,
         "@miorin/dsh-auto-pin-session": true
@@ -107,7 +109,8 @@
     "@miorin/dsh-session-rewind": "0.1.3",
     "@miorin/dsh-session-sounds": "0.1.5",
     "@miorin/dsh-session-title-history": "0.1.4",
-    "@miorin/dsh-agent-preset-switch": "0.1.6"
+    "@miorin/dsh-agent-preset-switch": "0.1.6",
+    "@miorin/dsh-session-mention": "link:../dsh-session-mention"
   },
   "publishConfig": {
     "access": "public"

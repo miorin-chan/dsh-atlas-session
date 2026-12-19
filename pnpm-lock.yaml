@@ -29,6 +29,9 @@ importers:
       '@miorin/dsh-session-caesura':
         specifier: 0.1.5
         version: 0.1.5
+      '@miorin/dsh-session-mention':
+        specifier: link:../dsh-session-mention
+        version: link:../dsh-session-mention
       '@miorin/dsh-session-rewind':
         specifier: 0.1.3
         version: 0.1.3

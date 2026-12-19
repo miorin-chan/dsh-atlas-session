@@ -7,6 +7,7 @@ and view session title history.
 In the model menu, save a model and reasoning effort together, then switch presets in one click.
 Open **Model presets** in this bundle to add combinations from recent chats.
 Click the rewind icon beside Copy on a user message to return it to the composer.
+Under a completed reply, click the branch icon with quotation marks to reference this chat in a new draft.
 Click the translate icon under any message to stream a translation with your configured LLM.
 While the session is busy, the Send icon shows when clicking it would queue the message.
 New sessions can be automatically pinned in the sidebar when you send the first message.

@@ -24,6 +24,11 @@
 - [君子未言](../../dsh-session-rewind/README.zh.md)。
   在普通用户消息的复制按钮左侧点回退图标，可将该轮消息放回输入框并归档原对话。
 
+- [引用到新对话](../../dsh-session-mention/README.zh.md)。
+  在任一已完成的助手回复下方，点 **Fork** 左侧带引号的分支图标，在同一工作区打开新对话。
+  输入框会保留已有草稿，并插入以当前会话标题显示的原生引用。
+  引用指向整个会话，消息由你手动发送。
+
 - [消息翻译](../../dsh-message-translate/README.zh.md)。
   在用户消息或助手回复的操作行点翻译图标，用 DSH 已配置的 LLM 流式翻译该条消息并在下方以 Markdown 显示译文，
   支持切换目标语言和模型。
@@ -47,7 +52,7 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-当前「切换智能体预设」和「模型预设」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
+当前「引用到新对话」通过 `link:../dsh-session-mention` 使用同工作区源码，其余十个成员固定为注册表版本。
 「切换智能体预设」沿用行 ID `dsh-preset-switch`，已有的开关设置继续生效。
 本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
 卡片的启停由 profile 的 bundle 选择管理，卡内开关按行 ID 管理。
@@ -120,6 +125,13 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
 - [Left Unsaid](../../dsh-session-rewind/README.md).
   Click the rewind icon beside **Copy** on an ordinary user message to return it to the composer
   and archive the original conversation.
+
+- [Reference in new chat](../../dsh-session-mention/README.md).
+  Under any completed assistant reply, click the branch icon with quotation marks to the left of **Fork**.
+  A new chat opens in the same workspace.
+  The composer keeps any draft and inserts a native reference to the entire conversation, labeled with its title.
+  You can edit the draft before sending.
+  Nothing is sent automatically.
 
 - [Message translation](../../dsh-message-translate/README.md).
   Click the translate icon in a user or assistant message’s action row

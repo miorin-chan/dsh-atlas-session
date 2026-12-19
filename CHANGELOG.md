@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Include **Reference in new chat** after **Left Unsaid**, enabled by default.
+  From a completed reply, open a new chat in the same workspace with a reference to the entire conversation
+  in the draft.
+
 ## 0.2.5 — 2026-12-19
 
 - Switch to `@miorin/dsh-agent-preset-switch@0.1.6` (keeping the existing `dsh-preset-switch` toggle ID)
