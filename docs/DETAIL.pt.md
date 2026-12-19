@@ -7,9 +7,16 @@ Receba sugestões de próximos passos, salve notas finais privadas,
 consulte o histórico de títulos e ouça alertas no macOS.
 Use os ícones abaixo das mensagens para traduzi-las com o LLM configurado ou devolver uma
 mensagem sua ao campo de entrada.
-O ícone de ramificação com aspas abaixo de uma resposta concluída abre um novo chat com
-uma referência à conversa inteira.
 O ícone de envio indica se a mensagem vai entrar na fila.
 Novas sessões podem ser fixadas automaticamente ao enviar a primeira mensagem.
+
+**Referência em uma nova conversa**.
+Clique no ícone de ramificação com aspas abaixo de uma resposta concluída para adicionar
+uma referência à conversa inteira ao fim do rascunho e abrir a nova conversa.
+Clique com ⌘ no Mac ou Ctrl nos demais sistemas para ficar na página e reunir referências
+de várias conversas no mesmo espaço de trabalho.
+Ao terminar, clique sem pressionar teclas ou abra a nova conversa diretamente.
+Cada conversa é adicionada uma única vez.
+Nada é enviado automaticamente.
 
 [Documentação completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

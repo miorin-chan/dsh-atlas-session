@@ -25,9 +25,11 @@
   在普通用户消息的复制按钮左侧点回退图标，可将该轮消息放回输入框并归档原对话。
 
 - [引用到新对话](../../dsh-session-mention/README.zh.md)。
-  在任一已完成的助手回复下方，点 **Fork** 左侧带引号的分支图标，在同一工作区打开新对话。
-  输入框会保留已有草稿，并插入以当前会话标题显示的原生引用。
-  引用指向整个会话，消息由你手动发送。
+  在任一已完成的助手回复下方，点 **Fork** 左侧带引号的分支图标，
+  将当前会话的原生标题引用追加到同一工作区的新对话草稿末尾，并打开新对话。
+  要收集多个对话，按住 ⌘（非 Mac 用 Ctrl）点击，追加引用后会留在当前页。
+  在同一工作区的其他对话中重复操作，最后松开按键再点一次，或直接打开新对话。
+  引用指向整个会话。同一会话只添加一次，草稿不会自动发送。
 
 - [消息翻译](../../dsh-message-translate/README.zh.md)。
   在用户消息或助手回复的操作行点翻译图标，用 DSH 已配置的 LLM 流式翻译该条消息并在下方以 Markdown 显示译文，
@@ -128,10 +130,11 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
 
 - [Reference in new chat](../../dsh-session-mention/README.md).
   Under any completed assistant reply, click the branch icon with quotation marks to the left of **Fork**.
-  A new chat opens in the same workspace.
-  The composer keeps any draft and inserts a native reference to the entire conversation, labeled with its title.
-  You can edit the draft before sending.
-  Nothing is sent automatically.
+  This appends a native reference to the end of the new chat draft in the same workspace and opens the new chat.
+  The reference shows the title and points to the entire conversation.
+  To add a reference and stay on the page, ⌘-click on Mac or Ctrl-click on other platforms.
+  Repeat across chats in the same workspace, then click normally or open the new chat directly.
+  Each chat is added only once. Nothing is sent automatically.
 
 - [Message translation](../../dsh-message-translate/README.md).
   Click the translate icon in a user or assistant message’s action row

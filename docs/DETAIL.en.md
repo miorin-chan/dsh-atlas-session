@@ -4,8 +4,13 @@ Choose a model preset in the composer’s model menu to set the model and reason
 
 Get next-step suggestions, save private closing notes, hear alerts on macOS and view title history.
 Use the icons under a message to translate it with your configured LLM or rewind a user message to the composer.
-Under a completed reply, click the branch icon with quotation marks to reference the whole chat in a new draft.
 The Send icon shows when a message will be queued.
 New sessions can be pinned automatically when you send the first message.
+
+**Reference in new chat**. Click the branch icon with quotation marks under a completed reply.
+The new chat opens with a reference to the whole conversation at the end of the draft.
+⌘-click on Mac or Ctrl-click elsewhere to stay on the page and collect references from chats in the same workspace.
+Finish with a regular click or open the new chat directly.
+Each chat is added once. Nothing is sent automatically.
 
 [Full documentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)
