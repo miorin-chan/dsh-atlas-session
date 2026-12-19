@@ -64,7 +64,7 @@
       "plugins": [
         "@miorin/dsh-next-actions",
         "@miorin/dsh-session-caesura",
-        "@miorin/dsh-preset-switch",
+        "@miorin/dsh-agent-preset-switch",
         "@miorin/dsh-model-presets",
         "@miorin/dsh-session-sounds",
         "@miorin/dsh-session-title-history",
@@ -76,7 +76,7 @@
       "defaults": {
         "@miorin/dsh-next-actions": true,
         "@miorin/dsh-session-caesura": true,
-        "@miorin/dsh-preset-switch": true,
+        "@miorin/dsh-agent-preset-switch": true,
         "@miorin/dsh-model-presets": true,
         "@miorin/dsh-session-sounds": true,
         "@miorin/dsh-session-title-history": true,
@@ -103,11 +103,11 @@
     "@miorin/dsh-message-translate": "0.1.3",
     "@miorin/dsh-model-presets": "link:../dsh-model-presets",
     "@miorin/dsh-next-actions": "0.1.12",
-    "@miorin/dsh-preset-switch": "0.1.5",
     "@miorin/dsh-session-caesura": "0.1.4",
     "@miorin/dsh-session-rewind": "0.1.3",
     "@miorin/dsh-session-sounds": "0.1.4",
-    "@miorin/dsh-session-title-history": "0.1.4"
+    "@miorin/dsh-session-title-history": "0.1.4",
+    "@miorin/dsh-agent-preset-switch": "link:../dsh-agent-preset-switch"
   },
   "publishConfig": {
     "access": "public"

@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Link `@miorin/dsh-agent-preset-switch` locally and keep the existing `dsh-preset-switch` toggle ID.
 - Include model and reasoning presets as an independent member linked to the local checkout.
 - Require DSH 0.3.0-rc.4 for the native model menu extension.
 

@@ -9,8 +9,8 @@
   点回复下方的建议，把它填入输入框继续编辑。
 - [结语笔记](../../dsh-session-caesura/README.zh.md)。
   一轮结束后，点发送按钮旁的 `𝄽`，把草稿存为当前浏览器里的私人笔记。
-- [Agent 模式切换](../../dsh-preset-switch/README.zh.md)。
-  会话空闲时，从标题栏的 preset 名旁打开选择器。
+- [切换智能体预设](../../dsh-agent-preset-switch/README.zh.md)。
+  会话空闲时，从标题栏或用 `/agent-preset-switch` 选择预设。
 - [模型预设](../../dsh-model-presets/README.zh.md)。
   从输入框的模型菜单中保存或选用模型和推理等级。
   展开「插件 → 会话模块化改良计划 → 模型预设」，可以从最近 50 个主对话用过的组合中添加预设。
@@ -47,7 +47,8 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-当前「模型预设」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
+当前「切换智能体预设」和「模型预设」使用指向同工作区源码的本地 `link:`，其余成员固定为注册表版本。
+「切换智能体预设」沿用行 ID `dsh-preset-switch`，已有的开关设置继续生效。
 本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
 卡片的启停由 profile 的 bundle 选择管理，卡内开关按行 ID 管理。
 
@@ -104,8 +105,8 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   Click a suggestion below a reply to put it in the composer for editing.
 - [Closing note](../../dsh-session-caesura/README.md).
   After a turn, click `𝄽` beside Send to save the draft as a private note in this browser.
-- [Agent mode switch](../../dsh-preset-switch/README.md).
-  When the session is idle, open the menu beside the preset name in the header.
+- [Agent preset switch](../../dsh-agent-preset-switch/README.md).
+  When the session is idle, choose a preset from the header or use `/agent-preset-switch`.
 - [Model presets](../../dsh-model-presets/README.md).
   Save and select models with reasoning efforts in the composer’s model menu.
   Expand **Model presets** in this bundle’s settings to add combinations from up to 50 recent chats.

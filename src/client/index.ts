@@ -6,7 +6,7 @@ const runtime = createAggregateClient({
   members: [
     "@miorin/dsh-next-actions",
     "@miorin/dsh-session-caesura",
-    "@miorin/dsh-preset-switch",
+    "@miorin/dsh-agent-preset-switch",
     "@miorin/dsh-model-presets",
     "@miorin/dsh-session-sounds",
     "@miorin/dsh-session-title-history",
@@ -18,7 +18,7 @@ const runtime = createAggregateClient({
   defaults: {
     "@miorin/dsh-next-actions": true,
     "@miorin/dsh-session-caesura": true,
-    "@miorin/dsh-preset-switch": true,
+    "@miorin/dsh-agent-preset-switch": true,
     "@miorin/dsh-model-presets": true,
     "@miorin/dsh-session-sounds": true,
     "@miorin/dsh-session-title-history": true,

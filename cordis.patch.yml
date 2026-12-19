@@ -10,9 +10,9 @@
     # @miorin/dsh-session-caesura
     - id: dsh-session-caesura
       name: '@miorin/dsh-session-caesura'
-    # @miorin/dsh-preset-switch
+    # @miorin/dsh-agent-preset-switch
     - id: dsh-preset-switch
-      name: '@miorin/dsh-preset-switch'
+      name: '@miorin/dsh-agent-preset-switch'
     # @miorin/dsh-model-presets
     - id: dsh-model-presets
       name: '@miorin/dsh-model-presets'

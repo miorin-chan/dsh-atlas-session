@@ -13,8 +13,8 @@ plugins:
   - name: '@miorin/dsh-session-caesura'
     spec: 0.1.4
     enabled: true
-  - name: '@miorin/dsh-preset-switch'
-    spec: 0.1.5
+  - name: '@miorin/dsh-agent-preset-switch'
+    spec: 'link:../dsh-agent-preset-switch'
     enabled: true
   - name: '@miorin/dsh-model-presets'
     spec: 'link:../dsh-model-presets'

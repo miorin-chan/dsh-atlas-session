@@ -10,7 +10,7 @@
 ## 目标体验与边界
 
 - **十个成员默认均启用**，包括下一步提示（`@miorin/dsh-next-actions`）、
-  结语笔记（`@miorin/dsh-session-caesura`）、空闲时切换 Agent 预设（`@miorin/dsh-preset-switch`）、
+  结语笔记（`@miorin/dsh-session-caesura`）、空闲时切换智能体预设（`@miorin/dsh-agent-preset-switch`）、
   在输入框切换模型与推理等级的组合（`@miorin/dsh-model-presets`）、
   macOS 会话声音提醒（`@miorin/dsh-session-sounds`）、会话标题历史（`@miorin/dsh-session-title-history`）、
   对话回退（`@miorin/dsh-session-rewind`）、消息翻译（`@miorin/dsh-message-translate`）、
@@ -26,7 +26,7 @@
 | 场景 | 可观察结果 |
 | --- | --- |
 | 整卡安装与成员呈现 | 安装并启用后在插件管理页显示单一会话卡片及全部十个独立成员开关，成员状态与默认配置一致。 |
-| 模型预设 | 从成员设置添加最近用过的组合，在模型菜单中选用。标题栏的 Agent 预设保持独立。 |
+| 模型预设 | 从成员设置添加最近用过的组合，在模型菜单中选用。标题栏的智能体预设保持独立。 |
 | 独立启停与互不干扰 | 关闭或开启任一成员时，其余九项配置与行为保持不变。 |
 | 互斥与整包退场 | 与独立源插件冲突时按行 ID 校验暴露，停用或移除整包后十项会话增强同步撤下并可恢复默认。 |
 
