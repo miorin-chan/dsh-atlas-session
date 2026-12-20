@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan de mejora modular para sesiones",
-    "description": "Elige entre 13 funciones, como los preajustes de agente y modelo, sesiones no leídas persistentes, referencias a chats y lectura de chats archivados.",
+    "description": "Elige entre 14 funciones, como los preajustes de agente y modelo, sesiones no leídas persistentes, referencias a chats, lectura de chats archivados y destilar sesión.",
     "detail": "docs/DETAIL.es.md"
   }
 }

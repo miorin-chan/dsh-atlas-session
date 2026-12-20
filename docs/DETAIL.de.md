@@ -1,4 +1,4 @@
-Alle 13 Funktionen lassen sich einzeln ein- und ausschalten.
+Alle 14 Funktionen lassen sich einzeln ein- und ausschalten.
 Bei inaktiver Sitzung wechseln Sie die Agent-Voreinstellung in der Kopfzeile.
 Mit einer Modellvorgabe im Modellmenü des Eingabefelds ändern Sie Modell und Denkaufwand zusammen.
 
@@ -22,5 +22,8 @@ Der Chat bleibt im Archiv.
 
 **Dauerhaft ungelesen**. Behält Ungelesen-Markierungen über DSH-Neustarts bei und lässt in den Einstellungen wählen,
 ob das Lesen erst am unteren Ende, nach fortlaufender Verweildauer, beim Antworten oder nur manuell gilt.
+
+**Sitzung destillieren**. Über **Destillieren** neben Fork oder `/distill` extrahieren Sie Runden ohne LLM-Aufruf
+in einen strukturierten neuen Chat in drei Detailstufen.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

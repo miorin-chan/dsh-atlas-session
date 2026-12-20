@@ -13,6 +13,7 @@ Click an archived chat in the sidebar to read it in DSH’s main area without re
 Click the translate icon under any message to stream a translation with your configured LLM.
 While the session is busy, the Send icon shows when clicking it would queue the message.
 New sessions can be automatically pinned in the sidebar when you send the first message.
-Each of the 13 features has its own switch.
+Distill any completed turn range into a new structured chat without calling the model.
+Each of the 14 features has its own switch.
 
 [Full documentation](docs/README.md#usage)

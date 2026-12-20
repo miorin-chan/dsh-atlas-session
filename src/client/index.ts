@@ -17,6 +17,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-message-translate",
     "@miorin/dsh-composer-queue-indicator",
     "@miorin/dsh-auto-pin-session",
+    "@miorin/dsh-session-distill",
   ],
   defaults: {
     "@miorin/dsh-next-actions": true,
@@ -32,6 +33,7 @@ const runtime = createAggregateClient({
     "@miorin/dsh-message-translate": true,
     "@miorin/dsh-composer-queue-indicator": true,
     "@miorin/dsh-auto-pin-session": true,
+    "@miorin/dsh-session-distill": true,
   },
 })
 

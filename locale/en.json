@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Session Modular Improvement Plan",
-    "description": "Choose from 13 session features, including Agent and model presets, persistent unread reminders, chat references and read-only access to archived chats.",
+    "description": "Choose from 14 session features, including Agent and model presets, persistent unread reminders, chat references, read-only access to archived chats and session distillation.",
     "detail": "docs/DETAIL.en.md"
   }
 }

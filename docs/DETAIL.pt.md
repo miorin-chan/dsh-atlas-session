@@ -1,4 +1,4 @@
-Você pode ativar ou desativar cada um dos 13 recursos separadamente.
+Você pode ativar ou desativar cada um dos 14 recursos separadamente.
 Quando a sessão estiver ociosa, troque a predefinição do agente no cabeçalho.
 No menu de modelos do campo de mensagem,
 escolha uma predefinição de modelo para mudar o modelo e o esforço de raciocínio de uma só vez.
@@ -26,5 +26,8 @@ Use a seta para voltar. A conversa continua arquivada.
 **Não lidas persistentes**. Mantém os avisos de sessões não lidas após reiniciar o DSH e permite escolher
 nas configurações se eles somem ao rolar até o fim, permanecer focado por alguns segundos seguidos,
 responder ou apenas manualmente.
+
+**Destilar sessão**. Clique em **Destilar** ao lado de Fork ou use `/distill` para extrair turnos em três
+níveis sem chamar o modelo nem alterar o original.
 
 [Documentação completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

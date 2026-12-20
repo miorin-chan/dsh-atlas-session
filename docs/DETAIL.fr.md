@@ -1,4 +1,4 @@
-Les 13 fonctions s’activent séparément.
+Les 14 fonctions s’activent séparément.
 Quand la session est inactive, changez de préréglage d’agent dans l’en-tête.
 Dans le menu des modèles de la zone de saisie,
 choisissez un préréglage de modèle pour changer à la fois le modèle et l’effort de raisonnement.
@@ -27,5 +27,8 @@ La discussion reste archivée.
 **Non lus persistants**.
 Conserve les rappels de sessions non lues après redémarrage de DSH et permet de régler quand les effacer :
 bas de conversation, présence continue, réponse ou marquage manuel.
+
+**Distiller la session**. Cliquez sur **Distiller** près de Fork ou lancez `/distill` pour extraire les
+tours en trois niveaux sans appel LLM ni modification de l’original.
 
 [Documentation complète](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

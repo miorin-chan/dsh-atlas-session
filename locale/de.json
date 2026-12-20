@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Sitzungen",
-    "description": "Wählen Sie aus 13 Funktionen, darunter Agent- und Modellvorgaben, dauerhafte Ungelesen-Markierungen, Chatverweise und Lesezugriff auf archivierte Chats.",
+    "description": "Wählen Sie aus 14 Funktionen, darunter Agent- und Modellvorgaben, dauerhafte Ungelesen-Markierungen, Chatverweise, Lesezugriff auf archivierte Chats und Sitzung destillieren.",
     "detail": "docs/DETAIL.de.md"
   }
 }

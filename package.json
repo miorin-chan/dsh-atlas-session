@@ -74,7 +74,8 @@
         "@miorin/dsh-archived-session-viewer",
         "@miorin/dsh-message-translate",
         "@miorin/dsh-composer-queue-indicator",
-        "@miorin/dsh-auto-pin-session"
+        "@miorin/dsh-auto-pin-session",
+        "@miorin/dsh-session-distill"
       ],
       "defaults": {
         "@miorin/dsh-next-actions": true,
@@ -89,7 +90,8 @@
         "@miorin/dsh-archived-session-viewer": true,
         "@miorin/dsh-message-translate": true,
         "@miorin/dsh-composer-queue-indicator": true,
-        "@miorin/dsh-auto-pin-session": true
+        "@miorin/dsh-auto-pin-session": true,
+        "@miorin/dsh-session-distill": true
       }
     },
     "client": {
@@ -116,7 +118,8 @@
     "@miorin/dsh-agent-preset-switch": "0.1.6",
     "@miorin/dsh-session-mention": "link:../dsh-session-mention",
     "@miorin/dsh-archived-session-viewer": "link:../dsh-archived-session-viewer",
-    "@miorin/dsh-session-unread": "link:../dsh-session-unread"
+    "@miorin/dsh-session-unread": "link:../dsh-session-unread",
+    "@miorin/dsh-session-distill": "link:../dsh-session-distill"
   },
   "publishConfig": {
     "access": "public"

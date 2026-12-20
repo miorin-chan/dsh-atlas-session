@@ -32,6 +32,9 @@ importers:
       '@miorin/dsh-session-caesura':
         specifier: 0.1.5
         version: 0.1.5
+      '@miorin/dsh-session-distill':
+        specifier: link:../dsh-session-distill
+        version: link:../dsh-session-distill
       '@miorin/dsh-session-mention':
         specifier: link:../dsh-session-mention
         version: link:../dsh-session-mention

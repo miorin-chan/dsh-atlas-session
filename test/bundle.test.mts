@@ -44,7 +44,7 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
   const memberNames = rows.slice(0, -1).map(row => row.name.split('/').slice(0, 2).join('/'))
   const deduped = memberNames.filter((name, index) => index === 0 || memberNames[index - 1] !== name)
   assert.deepEqual(deduped, manifest.dsh.aggregate.plugins)
-  assert.equal(deduped.length, 13)
+  assert.equal(deduped.length, 14)
   assert.equal(manifest.dependencies['@miorin/dsh-atlas-workspace'], undefined)
   assert.equal(manifest.dependencies['@miorin/dsh-workspace-switcher'], undefined)
   const mentionIndex = rows.findIndex(row => row.id === 'dsh-session-mention')
@@ -56,6 +56,7 @@ test('declares member plugin rows in order plus the aggregate runtime row', asyn
     ['dsh-session-unread', '@miorin/dsh-session-unread'],
     ['dsh-session-mention', '@miorin/dsh-session-mention'],
     ['dsh-archived-session-viewer', '@miorin/dsh-archived-session-viewer'],
+    ['dsh-session-distill', '@miorin/dsh-session-distill'],
   ]) {
     assert.deepEqual(rows.filter(row => row.name === name), [{ id, name }])
     assert.equal(manifest.dsh.aggregate.defaults[name], true)
@@ -70,12 +71,14 @@ test('localized details match the viewer title and the number of members', async
     const { meta } = JSON.parse(await read(`locale/${locale}.json`))
     const viewer = JSON.parse(await read(import.meta.resolve(`@miorin/dsh-archived-session-viewer/locale/${locale}.json`)))
     const unread = JSON.parse(await read(import.meta.resolve(`@miorin/dsh-session-unread/locale/${locale}.json`)))
+    const distill = JSON.parse(await read(import.meta.resolve(`@miorin/dsh-session-distill/locale/${locale}.json`)))
     assert.equal(meta.detail, `docs/DETAIL.${locale}.md`)
     const detail = await read(meta.detail)
     assert.ok(meta.description.includes(count), `${locale} description should list ${count} features`)
     assert.ok(detail.includes(count), `${locale} details should list ${count} features`)
     assert.ok(detail.includes(viewer.meta.title), `${locale} details should name ${viewer.meta.title}`)
     assert.ok(detail.includes(unread.meta.title), `${locale} details should name ${unread.meta.title}`)
+    assert.ok(detail.includes(distill.meta.title), `${locale} details should name ${distill.meta.title}`)
   }
 })
 
