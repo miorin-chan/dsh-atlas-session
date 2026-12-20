@@ -1,4 +1,4 @@
-Você pode ativar ou desativar cada um dos 11 recursos separadamente.
+Você pode ativar ou desativar cada um dos 12 recursos separadamente.
 Quando a sessão estiver ociosa, troque a predefinição do agente no cabeçalho.
 No menu de modelos do campo de mensagem,
 escolha uma predefinição de modelo para mudar o modelo e o esforço de raciocínio de uma só vez.
@@ -18,5 +18,9 @@ de várias conversas no mesmo espaço de trabalho.
 Ao terminar, clique sem pressionar teclas ou abra a nova conversa diretamente.
 Cada conversa é adicionada uma única vez.
 Nada é enviado automaticamente.
+
+**Ver conversas arquivadas**.
+Na barra lateral, clique no ícone de olho ao lado de uma conversa arquivada para abri-la em modo somente leitura.
+A conversa continua arquivada.
 
 [Documentação completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

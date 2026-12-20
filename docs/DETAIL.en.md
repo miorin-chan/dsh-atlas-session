@@ -1,4 +1,4 @@
-Each of the 11 features has its own switch.
+Each of the 12 features has its own switch.
 When the session is idle, switch Agent presets in the header.
 Choose a model preset in the composer’s model menu to set the model and reasoning effort together.
 
@@ -12,5 +12,8 @@ The new chat opens with a reference to the whole conversation at the end of the 
 ⌘-click on Mac or Ctrl-click elsewhere to stay on the page and collect references from chats in the same workspace.
 Finish with a regular click or open the new chat directly.
 Each chat is added once. Nothing is sent automatically.
+
+**View archived chats**. Click the eye icon beside an archived chat in the sidebar to open a read-only view.
+The chat stays archived.
 
 [Full documentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

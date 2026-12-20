@@ -31,6 +31,13 @@
   在同一工作区的其他对话中重复操作，最后松开按键再点一次，或直接打开新对话。
   引用指向整个会话。同一会话只添加一次，草稿不会自动发送。
 
+- [查看归档会话](../../dsh-archived-session-viewer/README.zh.md)。
+  在侧栏显示已归档会话，点行末的眼睛图标，或在 `⋯` 菜单中选「查看归档会话」。
+  在只读窗口中按 ⌘F 或 Ctrl+F 筛选已加载的消息，按 Esc 回到原对话和草稿。
+  会话保持归档。启用「引用到新对话」时，点 ↙ 可回看归档的原会话，点「↗ 被引用于」可回看归档的后续对话。
+  如果还启用了「工作区切换」，可在平铺列表或工作区树中点击归档行，或选中后按回车。
+  停用查看器后，指向归档会话的引用链接会隐藏，两个列表中的归档行仅高亮。
+
 - [消息翻译](../../dsh-message-translate/README.zh.md)。
   在用户消息或助手回复的操作行点翻译图标，用 DSH 已配置的 LLM 流式翻译该条消息并在下方以 Markdown 显示译文，
   支持切换目标语言和模型。
@@ -54,7 +61,8 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-当前「引用到新对话」通过 `link:../dsh-session-mention` 使用同工作区源码，其余十个成员固定为注册表版本。
+「引用到新对话」与「查看归档会话」通过 `link:` 使用同工作区源码，其余十个成员固定为注册表版本。
+查看归档会话无需安装「工作区模块化改良计划」。
 「切换智能体预设」沿用行 ID `dsh-preset-switch`，已有的开关设置继续生效。
 本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
 卡片的启停由 profile 的 bundle 选择管理，卡内开关按行 ID 管理。
@@ -136,6 +144,16 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   Repeat across chats in the same workspace, then click normally or open the new chat directly.
   Each chat is added only once. Nothing is sent automatically.
 
+- [View archived chats](../../dsh-archived-session-viewer/README.md).
+  Show archived chats in the sidebar, then click the eye icon or choose **View archived chat** from the `⋯` menu.
+  In the read-only view, press ⌘F or Ctrl+F to filter loaded messages and Esc to return to your chat and draft.
+  The chat stays archived.
+  With **Reference in new chat** enabled, click ↙ to read an archived source chat or ↗ to read an archived follow-up.
+  If you also use **Workspace Switcher**, click an archived chat in the flat list
+  or workspace tree, or press Enter on it.
+  With the viewer off, links to archived chats disappear.
+  Selecting an archived chat in either list only highlights it.
+
 - [Message translation](../../dsh-message-translate/README.md).
   Click the translate icon in a user or assistant message’s action row
   to stream a Markdown translation using the LLM configured in DSH, with target-language and model selection.
@@ -161,3 +179,7 @@ Requires the DeepSeek Harness Web interface or Desktop on `>=0.3.0-rc.4 <0.3.1-0
    to avoid duplicate row IDs.
 3. In **Plugins → Add plugin**, select the bundle directory.
    Restore the saved switch states on the new card.
+
+**Reference in new chat** and **View archived chats** use local `link:` dependencies in this workspace.
+The other ten members use pinned registry versions.
+The viewer works without **Workspace Modular Improvement Plan**.

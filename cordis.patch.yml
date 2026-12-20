@@ -28,6 +28,9 @@
     # @miorin/dsh-session-mention
     - id: dsh-session-mention
       name: '@miorin/dsh-session-mention'
+    # @miorin/dsh-archived-session-viewer
+    - id: dsh-archived-session-viewer
+      name: '@miorin/dsh-archived-session-viewer'
     # @miorin/dsh-message-translate
     - id: dsh-message-translate
       name: '@miorin/dsh-message-translate'

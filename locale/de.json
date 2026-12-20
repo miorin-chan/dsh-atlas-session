@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Modularer Verbesserungsplan für Sitzungen",
-    "description": "Wählen Sie aus 11 Funktionen, darunter Agent- und Modellvorgaben, Verweise auf frühere Chats, Nachrichtenübersetzung und automatisches Anheften neuer Sitzungen.",
+    "description": "Wählen Sie aus 12 Funktionen, darunter Agent- und Modellvorgaben, Chatverweise und Lesezugriff auf archivierte Chats.",
     "detail": "docs/DETAIL.de.md"
   }
 }

@@ -1,4 +1,4 @@
-Puedes activar o desactivar las 11 funciones por separado.
+Puedes activar o desactivar las 12 funciones por separado.
 Cuando la sesión esté inactiva, cambia el preajuste del agente en la cabecera.
 Elige un preajuste de modelo en el menú de modelos del cuadro de texto para cambiar a la vez el modelo y
 el esfuerzo de razonamiento.
@@ -15,5 +15,9 @@ Con ⌘ en Mac o Ctrl en otros sistemas,
 haz clic sin salir de la página para reunir referencias de varios chats del mismo espacio de trabajo.
 Al terminar, haz clic sin pulsar teclas o abre el chat nuevo directamente.
 Cada chat se añade una sola vez. Nada se envía automáticamente.
+
+**Ver chats archivados**.
+En la barra lateral, haz clic en el icono del ojo junto a un chat archivado para abrirlo en modo de solo lectura.
+El chat sigue archivado.
 
 [Documentación completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

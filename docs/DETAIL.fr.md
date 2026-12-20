@@ -1,4 +1,4 @@
-Les 11 fonctions s’activent séparément.
+Les 12 fonctions s’activent séparément.
 Quand la session est inactive, changez de préréglage d’agent dans l’en-tête.
 Dans le menu des modèles de la zone de saisie,
 choisissez un préréglage de modèle pour changer à la fois le modèle et l’effort de raisonnement.
@@ -18,5 +18,9 @@ les références de plusieurs discussions du même espace de travail.
 Terminez par un clic simple ou ouvrez directement la nouvelle discussion.
 Chaque discussion n’est citée qu’une fois.
 Rien n’est envoyé automatiquement.
+
+**Lire les discussions archivées**. Dans la barre latérale,
+cliquez sur l’icône en forme d’œil à côté d’une discussion archivée pour l’ouvrir en lecture seule.
+Elle reste archivée.
 
 [Documentation complète](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

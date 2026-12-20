@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Session Modular Improvement Plan",
-    "description": "Choose from 11 session features, including Agent and model presets, references to earlier chats, message translation and automatic pinning.",
+    "description": "Choose from 12 session features, including Agent and model presets, chat references and read-only access to archived chats.",
     "detail": "docs/DETAIL.en.md"
   }
 }

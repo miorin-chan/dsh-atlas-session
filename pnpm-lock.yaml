@@ -11,6 +11,9 @@ importers:
       '@miorin/dsh-agent-preset-switch':
         specifier: 0.1.6
         version: 0.1.6
+      '@miorin/dsh-archived-session-viewer':
+        specifier: link:../dsh-archived-session-viewer
+        version: link:../dsh-archived-session-viewer
       '@miorin/dsh-auto-pin-session':
         specifier: 0.1.3
         version: 0.1.3

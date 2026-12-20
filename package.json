@@ -3,7 +3,7 @@
   "version": "0.2.5",
   "license": "MIT",
   "type": "module",
-  "description": "Choose from 11 session features, including Agent and model presets, references to earlier chats, message translation and automatic pinning.",
+  "description": "Choose from 12 session features, including Agent and model presets, chat references and read-only access to archived chats.",
   "keywords": [
     "deepseek-harness",
     "dsh",
@@ -70,6 +70,7 @@
         "@miorin/dsh-session-title-history",
         "@miorin/dsh-session-rewind",
         "@miorin/dsh-session-mention",
+        "@miorin/dsh-archived-session-viewer",
         "@miorin/dsh-message-translate",
         "@miorin/dsh-composer-queue-indicator",
         "@miorin/dsh-auto-pin-session"
@@ -83,6 +84,7 @@
         "@miorin/dsh-session-title-history": true,
         "@miorin/dsh-session-rewind": true,
         "@miorin/dsh-session-mention": true,
+        "@miorin/dsh-archived-session-viewer": true,
         "@miorin/dsh-message-translate": true,
         "@miorin/dsh-composer-queue-indicator": true,
         "@miorin/dsh-auto-pin-session": true
@@ -110,7 +112,8 @@
     "@miorin/dsh-session-sounds": "0.1.5",
     "@miorin/dsh-session-title-history": "0.1.4",
     "@miorin/dsh-agent-preset-switch": "0.1.6",
-    "@miorin/dsh-session-mention": "link:../dsh-session-mention"
+    "@miorin/dsh-session-mention": "link:../dsh-session-mention",
+    "@miorin/dsh-archived-session-viewer": "link:../dsh-archived-session-viewer"
   },
   "publishConfig": {
     "access": "public"

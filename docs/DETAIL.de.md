@@ -1,4 +1,4 @@
-Alle 11 Funktionen lassen sich einzeln ein- und ausschalten.
+Alle 12 Funktionen lassen sich einzeln ein- und ausschalten.
 Bei inaktiver Sitzung wechseln Sie die Agent-Voreinstellung in der Kopfzeile.
 Mit einer Modellvorgabe im Modellmenü des Eingabefelds ändern Sie Modell und Denkaufwand zusammen.
 
@@ -14,5 +14,9 @@ Mit ⌘-Klick auf dem Mac oder Strg-Klick (Ctrl) auf anderen Geräten bleiben Si
 Seite und sammeln Verweise aus mehreren Chats im selben Arbeitsbereich.
 Klicken Sie zum Schluss normal oder öffnen Sie den neuen Chat direkt.
 Jeder Chat erscheint nur einmal. Nichts wird automatisch gesendet.
+
+**Archivierte Chats ansehen**.
+Klicken Sie in der Seitenleiste auf das Augensymbol neben einem archivierten Chat, um ihn schreibgeschützt zu öffnen.
+Der Chat bleibt im Archiv.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)
