@@ -15,8 +15,8 @@ importers:
         specifier: link:../dsh-archived-session-viewer
         version: link:../dsh-archived-session-viewer
       '@miorin/dsh-auto-pin-session':
-        specifier: 0.1.3
-        version: 0.1.3
+        specifier: link:../dsh-auto-pin-session
+        version: link:../dsh-auto-pin-session
       '@miorin/dsh-composer-queue-indicator':
         specifier: 0.1.4
         version: 0.1.4
@@ -257,10 +257,6 @@ packages:
     engines: {node: ^22.18.0 || >=24.11.0}
     hasBin: true
 
-  '@miorin/dsh-auto-pin-session@0.1.3':
-    resolution: {integrity: sha512-jo4uYlkQM3sTdL9svwXLCCFeQU6Rp2WEDvZekoSPyjIFXJh8t9Z6ziD2lLLqAdZHHh5yblPMBG1YY1YdOSi4nQ==}
-    engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
-
   '@miorin/dsh-composer-queue-indicator@0.1.4':
     resolution: {integrity: sha512-rdlmyFWpPwQAnN+r/ALwOgk/92lqbm+XZr8V1u0GStzuDisJJorGED7DbyUokdEtOQLyyfY4Fp29MvtB/Ymw7A==}
     engines: {dsh: '>=0.3.0-alpha.1 <0.3.1-0'}
@@ -406,8 +402,6 @@ snapshots:
   '@miorin/dsh-agent-preset-switch@0.1.6': {}
 
   '@miorin/dsh-aggregate@0.1.1': {}
-
-  '@miorin/dsh-auto-pin-session@0.1.3': {}
 
   '@miorin/dsh-composer-queue-indicator@0.1.4': {}
 

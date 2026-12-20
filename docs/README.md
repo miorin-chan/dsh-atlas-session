@@ -69,8 +69,8 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-「持久未读会话」「引用到新对话」「查看归档会话」与「会话提炼」通过 `link:` 使用同工作区源码，
-其余十个成员固定为注册表版本。
+「持久未读会话」「引用到新对话」「查看归档会话」「入木三分」与「会话提炼」通过 `link:` 使用同工作区源码，
+其余九个成员固定为注册表版本。
 查看归档会话无需安装「工作区模块化改良计划」。
 「切换智能体预设」沿用行 ID `dsh-preset-switch`，已有的开关设置继续生效。
 本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
@@ -195,7 +195,7 @@ Requires the DeepSeek Harness Web interface or Desktop on `>=0.3.0-rc.4 <0.3.1-0
 3. In **Plugins → Add plugin**, select the bundle directory.
    Restore the saved switch states on the new card.
 
-**Persistent unread**, **Reference in new chat**, and **View archived chats** use local `link:` dependencies
-in this workspace.
-The other ten members use pinned registry versions.
+**Persistent unread**, **Reference in new chat**, **View archived chats**, **Autopin**,
+and **Session distill** use local `link:` dependencies in this workspace.
+The other nine members use pinned registry versions.
 The viewer works without **Workspace Modular Improvement Plan**.
