@@ -1,4 +1,4 @@
-Les 12 fonctions s’activent séparément.
+Les 13 fonctions s’activent séparément.
 Quand la session est inactive, changez de préréglage d’agent dans l’en-tête.
 Dans le menu des modèles de la zone de saisie,
 choisissez un préréglage de modèle pour changer à la fois le modèle et l’effort de raisonnement.
@@ -23,5 +23,9 @@ Rien n’est envoyé automatiquement.
 cliquez sur une discussion archivée pour l’ouvrir en lecture seule dans le volet principal de DSH.
 Utilisez la flèche de retour pour revenir à l’écran précédent.
 La discussion reste archivée.
+
+**Non lus persistants**.
+Conserve les rappels de sessions non lues après redémarrage de DSH et permet de régler quand les effacer :
+bas de conversation, présence continue, réponse ou marquage manuel.
 
 [Documentation complète](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

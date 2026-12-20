@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plano de melhoria modular para sessões",
-    "description": "Escolha entre 12 recursos, como predefinições de agente e modelo, referências a conversas e leitura de conversas arquivadas.",
+    "description": "Escolha entre 13 recursos, como predefinições de agente e modelo, sessões não lidas persistentes, referências a conversas e leitura de conversas arquivadas.",
     "detail": "docs/DETAIL.pt.md"
   }
 }

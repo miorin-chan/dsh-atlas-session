@@ -1,4 +1,4 @@
-Puedes activar o desactivar las 12 funciones por separado.
+Puedes activar o desactivar las 13 funciones por separado.
 Cuando la sesión esté inactiva, cambia el preajuste del agente en la cabecera.
 Elige un preajuste de modelo en el menú de modelos del cuadro de texto para cambiar a la vez el modelo y
 el esfuerzo de razonamiento.
@@ -19,5 +19,9 @@ Cada chat se añade una sola vez. Nada se envía automáticamente.
 **Ver chats archivados**.
 Haz clic en un chat archivado en la barra lateral para abrirlo en modo de solo lectura en el panel principal de DSH.
 Usa la flecha para volver. El chat sigue archivado.
+
+**No leídos persistentes**.
+Conserva los avisos de sesiones no leídas tras reiniciar DSH y permite configurar si se limpian al bajar hasta el final,
+permanecer enfocado unos segundos seguidos, responder o solo manualmente.
 
 [Documentación completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

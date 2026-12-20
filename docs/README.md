@@ -17,6 +17,8 @@
   添加后保留当前会话的选择。
 - [会话声音提醒](../../dsh-session-sounds/README.zh.md)。
   在 macOS 桌面端，回复完成或会话等你响应时播放提示音。
+- [持久未读会话](../../dsh-session-unread/README.zh.md)。
+  重启 DSH 后保留未读会话标记，并可在成员设置中选择滚到底部、窗口内连续停留指定秒数、回复或仅手动标记后才清除未读。
 - [会话标题历史](../../dsh-session-title-history/README.zh.md)。
   在侧栏打开会话行的 `⋯` 菜单，选择 **标题历史**，查看标题何时生成或修改；点过去标题右侧的 `↗` 可把它设回当前标题，
   对话里的 Agent 也能用 `session_title_history` 工具设回。
@@ -63,7 +65,7 @@
 3. 在 **插件 → 添加插件** 选择聚合包目录，然后在新卡片恢复各成员的开关状态。
 
 [聚合清单](../aggregate.yml)声明源插件的顺序和来源。
-「引用到新对话」与「查看归档会话」通过 `link:` 使用同工作区源码，其余十个成员固定为注册表版本。
+「持久未读会话」「引用到新对话」与「查看归档会话」通过 `link:` 使用同工作区源码，其余十个成员固定为注册表版本。
 查看归档会话无需安装「工作区模块化改良计划」。
 「切换智能体预设」沿用行 ID `dsh-preset-switch`，已有的开关设置继续生效。
 本地开发快照可以单独切换成员来源。生成器复制源插件的行 ID 与初始配置。
@@ -129,6 +131,9 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   Expand **Model presets** in this bundle’s settings to add combinations from up to 50 recent chats.
 - [Session sounds](../../dsh-session-sounds/README.md).
   On macOS Desktop, hear a cue when a reply finishes or the session needs your response.
+- [Persistent unread](../../dsh-session-unread/README.md).
+  Persist unread session reminders across DSH restarts and configure whether clearing them requires reaching the bottom,
+  staying continuously focused for a set duration, replying, or manual marking.
 - [Session title history](../../dsh-session-title-history/README.md).
   In the sidebar, open the session row’s `⋯` menu and select **Title history** to see
   when titles were generated or edited; click `↗` beside a past title to make it current again,
@@ -185,6 +190,7 @@ Requires the DeepSeek Harness Web interface or Desktop on `>=0.3.0-rc.4 <0.3.1-0
 3. In **Plugins → Add plugin**, select the bundle directory.
    Restore the saved switch states on the new card.
 
-**Reference in new chat** and **View archived chats** use local `link:` dependencies in this workspace.
+**Persistent unread**, **Reference in new chat**, and **View archived chats** use local `link:` dependencies
+in this workspace.
 The other ten members use pinned registry versions.
 The viewer works without **Workspace Modular Improvement Plan**.

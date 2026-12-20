@@ -1,4 +1,4 @@
-Each of the 12 features has its own switch.
+Each of the 13 features has its own switch.
 When the session is idle, switch Agent presets in the header.
 Choose a model preset in the composer’s model menu to set the model and reasoning effort together.
 
@@ -15,5 +15,9 @@ Each chat is added once. Nothing is sent automatically.
 
 **View archived chats**. Click an archived chat in the sidebar to open it in read-only mode in DSH’s main area.
 Use the back arrow to return. The chat stays archived.
+
+**Persistent unread**. Keeps unread session reminders across DSH restarts and lets you choose
+in its settings whether clearing them requires reaching the bottom, staying focused continuously for a set duration,
+replying, or manual marking.
 
 [Full documentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

@@ -44,6 +44,9 @@ importers:
       '@miorin/dsh-session-title-history':
         specifier: 0.1.4
         version: 0.1.4
+      '@miorin/dsh-session-unread':
+        specifier: link:../dsh-session-unread
+        version: link:../dsh-session-unread
     devDependencies:
       '@deepseek-ai/cordis':
         specifier: 4.2.1

@@ -1,4 +1,4 @@
-Alle 12 Funktionen lassen sich einzeln ein- und ausschalten.
+Alle 13 Funktionen lassen sich einzeln ein- und ausschalten.
 Bei inaktiver Sitzung wechseln Sie die Agent-Voreinstellung in der Kopfzeile.
 Mit einer Modellvorgabe im Modellmenü des Eingabefelds ändern Sie Modell und Denkaufwand zusammen.
 
@@ -19,5 +19,8 @@ Jeder Chat erscheint nur einmal. Nichts wird automatisch gesendet.
 Klicken Sie in der Seitenleiste auf einen archivierten Chat, um ihn im Hauptbereich von DSH schreibgeschützt zu öffnen.
 Mit dem Zurück-Pfeil kehren Sie zur vorherigen Ansicht zurück.
 Der Chat bleibt im Archiv.
+
+**Dauerhaft ungelesen**. Behält Ungelesen-Markierungen über DSH-Neustarts bei und lässt in den Einstellungen wählen,
+ob das Lesen erst am unteren Ende, nach fortlaufender Verweildauer, beim Antworten oder nur manuell gilt.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

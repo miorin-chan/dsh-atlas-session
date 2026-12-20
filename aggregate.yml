@@ -1,7 +1,7 @@
 name: '@miorin/dsh-atlas-session'
 version: 0.2.5
 private: false
-description: 'Choose from 12 session features, including Agent and model presets, chat references and read-only access to archived chats.'
+description: 'Choose from 13 session features, including Agent and model presets, persistent unread reminders, chat references and read-only access to archived chats.'
 license: MIT
 engines:
   dsh: '>=0.3.0-rc.4 <0.3.1-0'
@@ -21,6 +21,9 @@ plugins:
     enabled: true
   - name: '@miorin/dsh-session-sounds'
     spec: 0.1.5
+    enabled: true
+  - name: '@miorin/dsh-session-unread'
+    spec: link:../dsh-session-unread
     enabled: true
   - name: '@miorin/dsh-session-title-history'
     spec: 0.1.4

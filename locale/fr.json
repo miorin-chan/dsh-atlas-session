@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Plan d’amélioration modulaire des sessions",
-    "description": "Choisissez parmi 12 fonctions, dont les préréglages d’agent et de modèle, les références aux discussions et la lecture des discussions archivées.",
+    "description": "Choisissez parmi 13 fonctions, dont les préréglages d’agent et de modèle, les rappels non lus persistants, les références aux discussions et la lecture des discussions archivées.",
     "detail": "docs/DETAIL.fr.md"
   }
 }

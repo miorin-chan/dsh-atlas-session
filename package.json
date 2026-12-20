@@ -67,6 +67,7 @@
         "@miorin/dsh-agent-preset-switch",
         "@miorin/dsh-model-presets",
         "@miorin/dsh-session-sounds",
+        "@miorin/dsh-session-unread",
         "@miorin/dsh-session-title-history",
         "@miorin/dsh-session-rewind",
         "@miorin/dsh-session-mention",
@@ -81,6 +82,7 @@
         "@miorin/dsh-agent-preset-switch": true,
         "@miorin/dsh-model-presets": true,
         "@miorin/dsh-session-sounds": true,
+        "@miorin/dsh-session-unread": true,
         "@miorin/dsh-session-title-history": true,
         "@miorin/dsh-session-rewind": true,
         "@miorin/dsh-session-mention": true,
@@ -113,7 +115,8 @@
     "@miorin/dsh-session-title-history": "0.1.4",
     "@miorin/dsh-agent-preset-switch": "0.1.6",
     "@miorin/dsh-session-mention": "link:../dsh-session-mention",
-    "@miorin/dsh-archived-session-viewer": "link:../dsh-archived-session-viewer"
+    "@miorin/dsh-archived-session-viewer": "link:../dsh-archived-session-viewer",
+    "@miorin/dsh-session-unread": "link:../dsh-session-unread"
   },
   "publishConfig": {
     "access": "public"

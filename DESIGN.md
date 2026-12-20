@@ -9,10 +9,10 @@
 
 ## 目标体验与边界
 
-- **十二个成员默认均启用**，包括下一步提示（`@miorin/dsh-next-actions`）、
+- **十三个成员默认均启用**，包括下一步提示（`@miorin/dsh-next-actions`）、
   结语笔记（`@miorin/dsh-session-caesura`）、空闲时切换智能体预设（`@miorin/dsh-agent-preset-switch`）、
-  在输入框切换模型与推理等级的组合（`@miorin/dsh-model-presets`）、
-  macOS 会话声音提醒（`@miorin/dsh-session-sounds`）、会话标题历史（`@miorin/dsh-session-title-history`）、
+  在输入框切换模型与推理等级的组合（`@miorin/dsh-model-presets`）、macOS 会话声音提醒（`@miorin/dsh-session-sounds`）、
+  持久未读会话（`@miorin/dsh-session-unread`）、会话标题历史（`@miorin/dsh-session-title-history`）、
   对话回退（`@miorin/dsh-session-rewind`）、引用到新对话（`@miorin/dsh-session-mention`）、
   查看归档会话（`@miorin/dsh-archived-session-viewer`）、消息翻译（`@miorin/dsh-message-translate`）、
   排队发送提示（`@miorin/dsh-composer-queue-indicator`）与入木三分自动置顶（`@miorin/dsh-auto-pin-session`）。
@@ -29,7 +29,8 @@
 
 | 场景 | 可观察结果 |
 | --- | --- |
-| 整卡安装与成员呈现 | 安装并启用后在插件管理页显示单一会话卡片及十二个独立成员开关，成员状态与默认配置一致。 |
+| 整卡安装与成员呈现 | 安装并启用后在插件管理页显示单一会话卡片及十三个独立成员开关，成员状态与默认配置一致。 |
+| 持久未读会话 | 重启 DSH 后未读会话标记自动恢复；可在成员设置中选择滚到底部、连续停留秒数、回复或仅手动标记后才清除未读。 |
 | 模型预设 | 从成员设置添加最近用过的组合，在模型菜单中选用。标题栏的智能体预设保持独立。 |
 | 引用到新对话 | 在任一已完成的助手回复下方，点 Fork 左侧带引号的分支图标，将指向整个会话的原生标题引用追加到同一工作区的新对话草稿末尾，并打开新对话。 |
 | 收集多个会话 | ⌘ 点击（非 Mac 用 Ctrl 点击）追加引用后留在当前页。在同一工作区的多个对话中收集后，普通点击或直接打开新对话可见全部引用。同一会话不重复，两种操作都不自动发送。用法放在插件详情页，对话中不增加额外提示。 |
