@@ -32,9 +32,11 @@
   引用指向整个会话。同一会话只添加一次，草稿不会自动发送。
 
 - [查看归档会话](../../dsh-archived-session-viewer/README.zh.md)。
-  在侧栏显示已归档会话，点行末的眼睛图标，或在 `⋯` 菜单中选「查看归档会话」。
-  在只读窗口中按 ⌘F 或 Ctrl+F 筛选已加载的消息，按 Esc 回到原对话和草稿。
-  会话保持归档。启用「引用到新对话」时，点 ↙ 可回看归档的原会话，点「↗ 被引用于」可回看归档的后续对话。
+  在侧栏显示归档会话后，可查看的归档行会在悬浮卡片中提示「已归档 · 可只读查看」。
+  单击该行，或在该行获得焦点后按 Enter 或空格键。
+  也可在 `⋯` 菜单中选「查看归档会话」。会话在 DSH 主区域以只读方式打开，保持归档。
+  点返回箭头或在只读面板内按 Esc 可回到原页面，原对话和草稿保留。
+  启用「引用到新对话」时，点 ↙ 可回看归档的原会话，点「↗ 被引用于」可回看归档的后续对话。
   如果还启用了「工作区切换」，可在平铺列表或工作区树中点击归档行，或选中后按回车。
   停用查看器后，指向归档会话的引用链接会隐藏，两个列表中的归档行仅高亮。
 
@@ -145,9 +147,12 @@ Atlas 新增的第九行可独立停用，停用后新会话不再自动置顶�
   Each chat is added only once. Nothing is sent automatically.
 
 - [View archived chats](../../dsh-archived-session-viewer/README.md).
-  Show archived chats in the sidebar, then click the eye icon or choose **View archived chat** from the `⋯` menu.
-  In the read-only view, press ⌘F or Ctrl+F to filter loaded messages and Esc to return to your chat and draft.
-  The chat stays archived.
+  Show archived chats in the sidebar.
+  Hover over a row to see whether you can open the chat in read-only mode.
+  Click the row, press Enter or Space while it has focus, or choose **View archived chat** from the `⋯` menu.
+  The chat opens in a read-only view in DSH’s main area and stays archived.
+  Click the back arrow or press Esc within the panel to return to the previous screen.
+  Your chat and draft are preserved.
   With **Reference in new chat** enabled, click ↙ to read an archived source chat or ↗ to read an archived follow-up.
   If you also use **Workspace Switcher**, click an archived chat in the flat list
   or workspace tree, or press Enter on it.

@@ -17,7 +17,7 @@ Al terminar, haz clic sin pulsar teclas o abre el chat nuevo directamente.
 Cada chat se añade una sola vez. Nada se envía automáticamente.
 
 **Ver chats archivados**.
-En la barra lateral, haz clic en el icono del ojo junto a un chat archivado para abrirlo en modo de solo lectura.
-El chat sigue archivado.
+Haz clic en un chat archivado en la barra lateral para abrirlo en modo de solo lectura en el panel principal de DSH.
+Usa la flecha para volver. El chat sigue archivado.
 
 [Documentación completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

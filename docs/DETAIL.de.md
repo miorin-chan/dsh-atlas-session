@@ -16,7 +16,8 @@ Klicken Sie zum Schluss normal oder öffnen Sie den neuen Chat direkt.
 Jeder Chat erscheint nur einmal. Nichts wird automatisch gesendet.
 
 **Archivierte Chats ansehen**.
-Klicken Sie in der Seitenleiste auf das Augensymbol neben einem archivierten Chat, um ihn schreibgeschützt zu öffnen.
+Klicken Sie in der Seitenleiste auf einen archivierten Chat, um ihn im Hauptbereich von DSH schreibgeschützt zu öffnen.
+Mit dem Zurück-Pfeil kehren Sie zur vorherigen Ansicht zurück.
 Der Chat bleibt im Archiv.
 
 [Vollständige Dokumentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

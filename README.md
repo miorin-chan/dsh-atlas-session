@@ -9,7 +9,7 @@ Open **Model presets** in this bundle to add combinations from recent chats.
 Click the rewind icon beside Copy on a user message to return it to the composer.
 Under a completed reply, click the branch icon with quotation marks to append a reference and open the new chat.
 ⌘-click on Mac or Ctrl-click elsewhere to stay on the page and collect references from chats in the same workspace.
-Click the eye icon beside an archived chat in the sidebar to read it without restoring it.
+Click an archived chat in the sidebar to read it in DSH’s main area without restoring it.
 Click the translate icon under any message to stream a translation with your configured LLM.
 While the session is busy, the Send icon shows when clicking it would queue the message.
 New sessions can be automatically pinned in the sidebar when you send the first message.

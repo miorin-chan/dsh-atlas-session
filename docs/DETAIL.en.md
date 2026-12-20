@@ -13,7 +13,7 @@ The new chat opens with a reference to the whole conversation at the end of the 
 Finish with a regular click or open the new chat directly.
 Each chat is added once. Nothing is sent automatically.
 
-**View archived chats**. Click the eye icon beside an archived chat in the sidebar to open a read-only view.
-The chat stays archived.
+**View archived chats**. Click an archived chat in the sidebar to open it in read-only mode in DSH’s main area.
+Use the back arrow to return. The chat stays archived.
 
 [Full documentation](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

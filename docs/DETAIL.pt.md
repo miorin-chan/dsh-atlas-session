@@ -20,7 +20,7 @@ Cada conversa é adicionada uma única vez.
 Nada é enviado automaticamente.
 
 **Ver conversas arquivadas**.
-Na barra lateral, clique no ícone de olho ao lado de uma conversa arquivada para abri-la em modo somente leitura.
-A conversa continua arquivada.
+Na barra lateral, clique em uma conversa arquivada para abri-la em modo somente leitura no painel principal do DSH.
+Use a seta para voltar. A conversa continua arquivada.
 
 [Documentação completa](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)

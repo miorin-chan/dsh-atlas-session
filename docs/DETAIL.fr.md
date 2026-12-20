@@ -20,7 +20,8 @@ Chaque discussion n’est citée qu’une fois.
 Rien n’est envoyé automatiquement.
 
 **Lire les discussions archivées**. Dans la barre latérale,
-cliquez sur l’icône en forme d’œil à côté d’une discussion archivée pour l’ouvrir en lecture seule.
-Elle reste archivée.
+cliquez sur une discussion archivée pour l’ouvrir en lecture seule dans le volet principal de DSH.
+Utilisez la flèche de retour pour revenir à l’écran précédent.
+La discussion reste archivée.
 
 [Documentation complète](https://github.com/miorin-chan/dsh-atlas-session/blob/main/docs/README.md#usage)
