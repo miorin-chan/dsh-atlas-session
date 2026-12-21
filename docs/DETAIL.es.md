@@ -20,9 +20,8 @@ Cada chat se añade una sola vez. Nada se envía automáticamente.
 Haz clic en un chat archivado en la barra lateral para abrirlo en modo de solo lectura en el panel principal de DSH.
 Usa la flecha para volver. El chat sigue archivado.
 
-**No leídos persistentes**.
-Conserva los avisos de sesiones no leídas tras reiniciar DSH y permite configurar si se limpian al bajar hasta el final,
-permanecer enfocado unos segundos seguidos, responder o solo manualmente.
+**¿No leído? Sin prisa.** Conserva los avisos de sesiones no leídas tras reiniciar DSH y permite configurar
+si se limpian al bajar hasta el final, permanecer enfocado unos segundos seguidos, responder o solo manualmente.
 
 **Destilar sesión**. Pulsa **Destilar** junto a Fork o ejecuta `/distill` para extraer turnos en tres niveles sin
 llamar al modelo ni modificar el original.

@@ -23,7 +23,7 @@ Nada é enviado automaticamente.
 Na barra lateral, clique em uma conversa arquivada para abri-la em modo somente leitura no painel principal do DSH.
 Use a seta para voltar. A conversa continua arquivada.
 
-**Não lidas persistentes**. Mantém os avisos de sessões não lidas após reiniciar o DSH e permite escolher
+**Não lido? Sem pressa.** Mantém os avisos de sessões não lidas após reiniciar o DSH e permite escolher
 nas configurações se eles somem ao rolar até o fim, permanecer focado por alguns segundos seguidos,
 responder ou apenas manualmente.
 

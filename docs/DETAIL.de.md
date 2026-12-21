@@ -20,8 +20,9 @@ Klicken Sie in der Seitenleiste auf einen archivierten Chat, um ihn im Hauptbere
 Mit dem Zurück-Pfeil kehren Sie zur vorherigen Ansicht zurück.
 Der Chat bleibt im Archiv.
 
-**Dauerhaft ungelesen**. Behält Ungelesen-Markierungen über DSH-Neustarts bei und lässt in den Einstellungen wählen,
-ob das Lesen erst am unteren Ende, nach fortlaufender Verweildauer, beim Antworten oder nur manuell gilt.
+**Ungelesen? Nur keine Eile.** Behält Ungelesen-Markierungen über DSH-Neustarts bei und lässt
+in den Einstellungen wählen, ob das Lesen erst am unteren Ende, nach fortlaufender Verweildauer,
+beim Antworten oder nur manuell gilt.
 
 **Sitzung destillieren**. Über **Destillieren** neben Fork oder `/distill` extrahieren Sie Runden ohne LLM-Aufruf
 in einen strukturierten neuen Chat in drei Detailstufen.

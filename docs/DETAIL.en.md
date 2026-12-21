@@ -16,7 +16,7 @@ Each chat is added once. Nothing is sent automatically.
 **View archived chats**. Click an archived chat in the sidebar to open it in read-only mode in DSH’s main area.
 Use the back arrow to return. The chat stays archived.
 
-**Persistent unread**. Keeps unread session reminders across DSH restarts and lets you choose
+**Unread? No rush.** Keeps unread session reminders across DSH restarts and lets you choose
 in its settings whether clearing them requires reaching the bottom, staying focused continuously for a set duration,
 replying, or manual marking.
 

@@ -24,9 +24,8 @@ cliquez sur une discussion archivée pour l’ouvrir en lecture seule dans le vo
 Utilisez la flèche de retour pour revenir à l’écran précédent.
 La discussion reste archivée.
 
-**Non lus persistants**.
-Conserve les rappels de sessions non lues après redémarrage de DSH et permet de régler quand les effacer :
-bas de conversation, présence continue, réponse ou marquage manuel.
+**Non lu ? Rien ne presse.** Conserve les rappels de sessions non lues après redémarrage de DSH et permet
+de régler quand les effacer : bas de conversation, présence continue, réponse ou marquage manuel.
 
 **Distiller la session**. Cliquez sur **Distiller** près de Fork ou lancez `/distill` pour extraire les
 tours en trois niveaux sans appel LLM ni modification de l’original.
