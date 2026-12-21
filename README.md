@@ -1,5 +1,9 @@
 # Session Modular Improvement Plan
 
+> [!WARNING]
+> **Retired & Archived (2026-12-21).** Secondary static Atlas aggregate bundles have been retired because they conflict with standalone leaf installations and add unnecessary layering.
+> Install the standalone `@miorin/dsh-*` plugins directly, or use [**@miorin/dsh-atlas-atlas**](https://github.com/miorin-chan/dsh-atlas-atlas) and [**@miorin/dsh-atlas-profile**](https://github.com/miorin-chan/dsh-atlas-profile) to combine and manage them on demand.
+
 [简体中文](README.zh.md)
 
 Get next-step suggestions, save closing notes, switch Agent presets, hear session alerts,
